@@ -5,7 +5,9 @@
 * Data telefonda tutuluyor olacak.
 
 ### Must
-* Kisisel profil bilgisi goruntuleyebilme-duzenliyebilme (Coklu profil)
+* Acilis animasyonu
+* Profil olusturma ekrani / Profil Secme ekrani (Coklu profil)
+* Kisisel profil bilgisi goruntuleyebilme-duzenliyebilme 
   * ad, soyad, yas, cinsiyet
 * Grafik ekrani
   * haftalik, aylik, senelik
@@ -14,10 +16,11 @@
   * Bildirimler
   * Thema degistirme
 * Sinav tarihi inputu ve timer (Coklu sinav)
-* Acilis animasyonu
+
 
 ### Nice to have
 * Hedefe dogru ilerleyen animasyon ?
+* Yapay zeka, alinan netler sonucunda sinav netlerinin tahmini
 
 
 

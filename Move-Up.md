@@ -11,11 +11,14 @@
   * ad, soyad, yas, cinsiyet
 * Grafik ekrani
   * haftalik, aylik, senelik
-* Sinav sonuclarini girebilecegi input ekranlari
+* Sinav (Hedef) olusturma,
+  * Sinav tarihi inputu ve timer (Coklu sinav)
+  * Ders olusturma, toplam soru sayisi
+* Derslere ait sinav sonuclarini girebilecegi input ekranlari
 * Ayarlar ekrani
   * Bildirimler
   * Thema degistirme
-* Sinav tarihi inputu ve timer (Coklu sinav)
+
 
 
 ### Nice to have

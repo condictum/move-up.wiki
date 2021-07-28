@@ -16,6 +16,7 @@
   * Ders olusturma, toplam soru sayisi
 * Derslere ait sinav sonuclarini girebilecegi input ekranlari
   * Final sinav sonucunu girisi yapabilme
+* Hazirlik sonuclari girisleri
 * Ayarlar ekrani
   * Bildirimler
   * Thema degistirme

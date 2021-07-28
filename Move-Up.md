@@ -6,13 +6,13 @@
 
 ### Must
 * Kisisel profil bilgisi goruntuleyebilme-duzenliyebilme (Coklu profil)
-** ad, soyad, yas, cinsiyet
+> * ad, soyad, yas, cinsiyet
 * Grafik ekrani
-** haftalik, aylik, senelik
+> * haftalik, aylik, senelik
 * Sinav sonuclarini girebilecegi input ekranlari
 * Ayarlar ekrani
-** Bildirimler
-** Thema degistirme
+> * Bildirimler
+> * Thema degistirme
 * Sinav tarihi inputu ve timer (Coklu sinav)
 * Acilis animasyonu
 
